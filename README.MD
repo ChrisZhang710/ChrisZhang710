@@ -54,14 +54,12 @@
 
 ### 📊 GitHub 統計數據 (Stats)
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ChrisZhang710&theme=github-dark&area=true&hide_border=true" alt="ChrisZhang710's GitHub Activity Graph" />
+  <img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" />
 </p>
-
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ChrisZhang710&show_icons=true&theme=dark" alt="ChrisZhang710's GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChrisZhang710&layout=compact&theme=dark&hide=html,css" alt="ChrisZhang710's Top Languages" />
+  <img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages" />
+  <img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
 </p>
-
 ---
 
 ### 📫 聯繫方式
