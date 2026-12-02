@@ -67,7 +67,7 @@
 ### 📫 聯繫方式
 
 * **Website:** [zhangcode.ddns.net](https://zhangcode.ddns.net)
-* **GitHub:** [@IAmPiHi](https://github.com/IAmPiHi)
+* **GitHub:** [@ChrisZhang710](https://github.com/ChrisZhang710)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer" />
