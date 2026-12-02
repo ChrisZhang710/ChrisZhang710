@@ -1,4 +1,4 @@
-# 👋 哈囉！我是 Chris Zhang (IAmPiHi)
+# 👋 哈囉！我是 Chris Zhang (ChrisZhang710)
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=IAmPiHi&label=Profile%20Views&color=0e75b6&style=flat" alt="IAmPiHi" />
@@ -54,12 +54,12 @@
 
 ### 📊 GitHub 統計數據 (Stats)
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=IAmPiHi&theme=github-dark&area=true&hide_border=true" alt="GitHub Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ChrisZhang710&theme=github-dark&area=true&hide_border=true" alt="GitHub Activity Graph" />
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=IAmPiHi&show_icons=true&theme=dark&include_all_commits=true" alt="IAmPiHi's GitHub stats" />
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=IAmPiHi&layout=compact&theme=dark&hide=html,css" alt="Top Languages" />
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ChrisZhang710&show_icons=true&theme=dark&include_all_commits=true" alt="IAmPiHi's GitHub stats" />
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ChrisZhang710&layout=compact&theme=dark&hide=html,css" alt="Top Languages" />
 </p>
 
 ---
